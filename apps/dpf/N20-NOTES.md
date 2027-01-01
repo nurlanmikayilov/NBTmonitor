@@ -10,6 +10,9 @@ project does not cover — upstream targets the diesel DDE engines B47/N47/N57/B
 | rpm | 4807 | u16 x0.25 | 711 rpm |
 | coolant | 5805 | u8 x0.75 - 48 | 106.5 C |
 | oil_temp | 4402 | u16 x0.75 - 48 | 101 C (5822, u8 - 60, agrees) |
+| oil_pressure | 586F | u16 x0.01 (tenths of bar) | 2.5 bar idle, 3 bar revved |
+
+No identifier found yet for oil pressure target or oil level.
 
 Gearbox oil temperature, clutch fill values, tyre pressures and cabin light also answered.
 
